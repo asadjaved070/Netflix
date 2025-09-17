@@ -1,0 +1,423 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: rgb(0, 0, 0);
+}
+
+.main {
+    height: 70vh;
+    background-image: url("img/bg.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    position: relative;
+}
+
+.main .box {
+    height: 70vh;
+    width: 100%;
+    background: black;
+    opacity: 0.65;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    max-width: 60vw;
+    margin: auto;
+    justify-content: space-between;
+    height: 72px;
+}
+
+nav img {
+    color: red;
+    width: 120px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    height: calc(100% - 72px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    gap: 18px;
+    padding: 0 29px;
+    text-align: center;
+}
+
+.hero> :nth-child(1) {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-size: 20px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-size: 18px;
+    font-weight: 400;
+    text-align: center;
+}
+
+
+.separation {
+    height: 1vh;
+    background: rgba(57, 55, 55, 0.654);
+}
+
+.btn {
+    padding: 3px 8px;
+    /* font-weight: bold; */
+    color: white;
+    background: rgba(255, 255, 255, 0.127);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-red {
+    background: rgba(255, 0, 0, 0.931);
+    color: white;
+    padding: 3px 14px;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.btn-red-sm {
+    background: rgba(255, 0, 0, 0.927);
+    color: white;
+}
+
+.main input {
+    padding: 3px 18px;
+    font-size: 16px;
+    border-radius: 4px;
+    color: rgba(255, 255, 255, 0.48);
+    background-color: rgba(23, 23, 23, 0.222);
+}
+
+.main input::placeholder {
+    font-size: 16px;
+    color: rgb(152, 152, 152);
+}
+
+.main input:focus {
+    border-color: rgba(255, 255, 255, 0.838);
+    outline: none;
+    color: white;
+    /* outline: 2px solid rgba(255, 255, 255, 0.095); */
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    max-width: 70vw;
+    color: white;
+
+}
+
+.firstimg {
+    position: relative;
+}
+
+.firstimg img {
+    /* width: 425px; */
+    width: 30vw;
+    position: relative;
+    z-index: 10;
+    overflow: hidden;
+}
+
+.firstimg video {
+    width: 26vw;
+    object-fit: contain;
+    position: absolute;
+    top: 61px;
+    right: 0;
+}
+
+
+
+.first>div {
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0;
+}
+
+.first>div :nth-child(1) {
+    font-size: 26px;
+    font-weight: bolder;
+}
+
+.first>div :nth-child(2) {
+    font-size: 18px;
+}
+
+.FAQ {
+    background: black;
+    color: white;
+    padding: 32px;
+}
+
+.FAQ h2 {
+    text-align: center;
+    font-size: 36px;
+}
+
+.FAQ-box {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    background: #2d2d2d;
+    padding: 18px;
+    max-width: 45vw;
+    margin: 10px auto;
+    cursor: pointer;
+    transition: all 100ms ease;
+}
+
+.FAQ-box:hover {
+    background: #414141;
+}
+
+.FAQ-box svg {
+    filter: invert(1);
+}
+
+footer {
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 12px;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+
+
+}
+
+.footer a {
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+footer .question {
+    padding: 28px 0;
+}
+.end{
+    text-align: center;
+    color: white;
+    margin:5vh auto;
+    max-width: 60vw;
+    /* margin-top: 5vh; */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width:534px) {
+    .hero div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1vw;
+        flex-direction: column;
+    }
+
+    .FAQ h2 {
+        font-size: 28px;
+    }
+
+    .FAQ-box {
+        padding: 16px;
+        max-width: 75vw;
+    }
+}
+
+@media only screen and (max-width:480px) {
+    nav {
+        max-width: 70vw;
+    }
+
+    .main nav button {
+        padding: 2px 5px;
+    }
+
+    .btn-red {
+        margin-top: 4px;
+    }
+
+    .first>div :nth-child(1) {
+        font-size: 20px;
+        font-weight: bolder;
+    }
+
+    .first>div :nth-child(2) {
+        font-size: 14px;
+    }
+
+    .main {
+        height: 79vh;
+    }
+
+    .main .box {
+        height: 79vh;
+    }
+
+}
+
+@media only screen and (max-width:350px) {
+    nav {
+        max-width: 80vw;
+    }
+
+    .main {
+        height: 70vh;
+    }
+
+    .main .box {
+        height: 70vh;
+    }
+
+    .btn-red {
+        padding: 3px 12px;
+        font-size: 14px;
+        border-radius: 4px;
+    }
+
+    .main input {
+        padding: 3px 12px;
+        font-size: 14px;
+        border-radius: 4px;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 28px;
+    }
+}
+
+@media screen and (max-width:750px) {
+    .first {
+        flex-wrap: wrap;
+    }
+    .firstimg img {
+        width: 40vw;
+    }
+
+    .firstimg video {
+        width: 36vw;
+    }
+
+    footer {
+        max-width: 70vw;
+        padding: 0;
+    }
+
+    .footer-item {
+        gap: 10px;
+    }
+}
+
+@media screen and (max-width:680px) {
+    footer {
+        max-width: 80vw;
+    }
+
+    .footer-item {
+        gap: 6px;
+    }
+}
+
+@media screen and (max-width:540px) {
+    nav {
+        max-width: 70vw;
+    }
+    .firstimg img {
+        width: 60vw;
+    }
+
+    .firstimg video {
+        width: 55vw;
+    }
+
+    .footer {
+        grid-template-columns: 1fr 1fr;
+    }
+    .footer-item {
+        gap: 10px;
+    }
+}
+@media screen and (max-width:840px) {
+    footer {
+        max-width: 70vw;
+    }
+}
+@media screen and (max-width: 430px) {
+    footer{
+        max-width: 80vw;
+        margin: auto;
+    } 
+}
